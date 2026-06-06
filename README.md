@@ -2,6 +2,11 @@
 
 A fully client-side personal finance tracker built with vanilla HTML, CSS, and JavaScript. No backend, no frameworks — just open `index.html` in a browser.
 
+## 🌐 Live Demo
+
+🔗 **Try FinFlow Here:**  
+https://gadekar328.github.io/Personal-Finance-Tracker--FinFlow/
+
 ## ✨ Features
 
 - **Dashboard** — Income, expenses, savings, net worth, and a financial health score at a glance

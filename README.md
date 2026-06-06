@@ -15,26 +15,36 @@ A fully client-side personal finance tracker built with vanilla HTML, CSS, and J
 - **Dark / Light Mode** — Toggle between themes; preference is saved
 - **Fully Offline** — All data stored in `localStorage`, nothing sent to any server
 
+## 📸 Screenshots
+
+### Dashboard Overview
+
+![Dashboard Screenshot](https://raw.githubusercontent.com/GADEKAR328/Personal-Finance-Tracker--FinFlow/9d886509397c7e2cf8a7aa95548fe9a5f93bd221/Dashboard%20Screenshot.jpg)
+
+### Financial Reports
+
+![Report Screenshot](https://raw.githubusercontent.com/GADEKAR328/Personal-Finance-Tracker--FinFlow/9d886509397c7e2cf8a7aa95548fe9a5f93bd221/Report%20Screenshot.jpg)
+
 ## 🗂 Project Structure
 
-```
+```text
 finflow/
-├── index.html          # Main HTML entry point
+├── index.html
 ├── css/
-│   └── style.css       # All styles (CSS variables, components, responsive)
+│   └── style.css
 └── js/
-    ├── db.js           # localStorage wrapper + utility functions
-    ├── navigation.js   # Page routing and sidebar
-    ├── charts.js       # Dashboard stats and Chart.js rendering
-    ├── transactions.js # Transaction list, filters, CRUD helpers
-    ├── budget.js       # Budget planner render and CRUD
-    ├── savings.js      # Savings goals render and CRUD
-    ├── investments.js  # Investment portfolio render and CRUD
-    ├── debt.js         # Debt/EMI tracker render and CRUD
-    ├── subscriptions.js# Subscriptions render and CRUD
-    ├── reports.js      # Monthly reports, CSV and PDF export
-    ├── modals.js       # All modal HTML templates and form save logic
-    └── app.js          # Theme toggle, toast notifications, app init
+    ├── db.js
+    ├── navigation.js
+    ├── charts.js
+    ├── transactions.js
+    ├── budget.js
+    ├── savings.js
+    ├── investments.js
+    ├── debt.js
+    ├── subscriptions.js
+    ├── reports.js
+    ├── modals.js
+    └── app.js
 ```
 
 ## 🚀 Getting Started
@@ -44,24 +54,22 @@ finflow/
 3. No build step, no install, no server required
 
 ```bash
-git clone https://github.com/your-username/finflow.git
-cd finflow
-open index.html   # macOS
-# or just double-click index.html on Windows/Linux
+git clone https://github.com/GADEKAR328/Personal-Finance-Tracker--FinFlow.git
+cd Personal-Finance-Tracker--FinFlow
 ```
 
 ## 🛠 Tech Stack
 
-- **HTML5** — Semantic markup
-- **CSS3** — Custom properties, Grid, Flexbox, animations
-- **Vanilla JavaScript** — ES6+, no frameworks
-- **[Chart.js 4.4](https://www.chartjs.org/)** — Charts (loaded via CDN)
-- **localStorage** — Client-side data persistence
+- HTML5
+- CSS3
+- Vanilla JavaScript (ES6+)
+- Chart.js 4.4
+- localStorage
 
 ## 📱 Responsive
 
-Works on desktop, tablet, and mobile. Sidebar collapses to a hamburger menu on smaller screens.
+Works on desktop, tablet, and mobile devices.
 
 ## 📄 License
 
-MIT — free to use and modify.
+MIT License — Free to use, modify, and distribute.
